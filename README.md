@@ -2,14 +2,9 @@
 
 A buyer has five quotations for one item and several partially delivered orders. Help the buyer compare delivered costs, see what is overdue and judge supplier reliability.
 
-Run these commands inside this folder (Python 3.9+, standard library only).
+## Start the browser app
 
-```sh
-python3 demo.py
-python3 -m unittest -v
-```
-
-The demo reads 6,000 synthetic JSONL records. Each record names an operation and its positional inputs. Edit the existing workflow module, keep passing cases green, and add a useful report of your choice. Demonstrate one record before and after your fix.
+Run `python3 app.py` from the repository root using Python 3.9 or newer (Windows: `py -3 app.py`). Open http://127.0.0.1:8765. See [STUDENT-START.md](STUDENT-START.md) for the full setup.
 
 ## Issue 1 · Compare delivered costs
 
@@ -23,8 +18,6 @@ Day numbers use the same calendar. An order is overdue strictly after its due da
 
 Return the percentage of completed orders delivered on time, rounded to one decimal. Return None when no orders are complete. Pending orders are excluded.
 
-## How to contribute
+## Your contribution
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the fork, branch and pull request workflow.
-
-Complete [approach.md](approach.md), [challenges.md](challenges.md) and [optimizations.md](optimizations.md).
+Fix the three workflows and build one original feature using HTML/CSS and Python. Keep the supplied tests intact and add regression tests. Follow [CONTRIBUTING.md](CONTRIBUTING.md) and the [issue briefs](ISSUES.md).

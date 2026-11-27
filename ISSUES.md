@@ -26,4 +26,6 @@ Expected behavior: Return the percentage of completed orders delivered on time, 
 
 Reproduce with python3 -m unittest -v from the track directory. Inspect the failing reliability examples and trace one input through demo.py. Add one fresh boundary regression and demonstrate the corrected output.
 
+## Browser acceptance and original feature
 
+Show ranked quotes with delivered-cost arithmetic, list overdue active orders and show on-time supplier rates. Verify the workflow with the browser starter and add one original feature. Record a normal case and an edge case with expected and observed results.
