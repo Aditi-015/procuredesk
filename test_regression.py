@@ -31,3 +31,12 @@ class RegressionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+import unittest
+from workflows import quote, late, reliability
+def test_reliability_pending_excluded(self):
+    self.assertEqual(reliability(3, 4, 2), 75.0)
+def test_reliability_no_completed_orders(self):
+    self.assertIsNone(reliability(0, 0, 5))
+if __name__ == "__main__":
+    unittest.main()
